@@ -9,8 +9,21 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        accent: "#67E452",
+        "accent-10": "rgba(103,228,82,0.1)",
+        "accent-20": "rgba(103,228,82,0.2)",
+        dark: "#212629",
+        card: "#F5F7F9",
+        secondary: "#6B7280",
+        error: "#EF4444",
+      },
+      borderRadius: {
+        card: "15px",
+        btn: "10px",
+        input: "8px",
+      },
+      fontFamily: {
+        sans: ["Montserrat", "sans-serif"],
       },
     },
   },
