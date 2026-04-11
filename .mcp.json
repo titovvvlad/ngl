@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "playwright-desktop": {
+      "command": "npx",
+      "args": [
+        "-y", "@playwright/mcp@latest",
+        "--headless", "--no-sandbox",
+        "--caps", "vision",
+        "--viewport-size", "1440x900"
+      ]
+    },
+    "playwright-tablet": {
+      "command": "npx",
+      "args": [
+        "-y", "@playwright/mcp@latest",
+        "--headless", "--no-sandbox",
+        "--caps", "vision",
+        "--viewport-size", "768x1024"
+      ]
+    },
+    "playwright-mobile": {
+      "command": "npx",
+      "args": [
+        "-y", "@playwright/mcp@latest",
+        "--headless", "--no-sandbox",
+        "--caps", "vision",
+        "--viewport-size", "375x812"
+      ]
+    }
+  }
+}

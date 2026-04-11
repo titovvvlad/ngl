@@ -1,0 +1,28 @@
+services:
+  netgrowthlab:
+    build: .
+    container_name: netgrowthlab
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    volumes:
+      - analytics-data:/app/data
+    environment:
+      - AMO_SUBDOMAIN=${AMO_SUBDOMAIN:-}
+      - AMO_TOKEN=${AMO_TOKEN:-}
+      - AMO_REFRESH_TOKEN=${AMO_REFRESH_TOKEN:-}
+      - AMO_CLIENT_ID=${AMO_CLIENT_ID:-}
+      - AMO_CLIENT_SECRET=${AMO_CLIENT_SECRET:-}
+      - AMO_REDIRECT_URI=${AMO_REDIRECT_URI:-}
+      - AMO_PIPELINE_ID=${AMO_PIPELINE_ID:-}
+      - AMO_STATUS_ID=${AMO_STATUS_ID:-}
+      - ANALYTICS_KEY=${ANALYTICS_KEY:-}
+    networks:
+      - founder-network
+
+volumes:
+  analytics-data:
+
+networks:
+  founder-network:
+    external: true

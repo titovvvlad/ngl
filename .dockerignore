@@ -1,0 +1,6 @@
+landing/node_modules
+landing/.next
+.env
+.claude
+*.md
+metrika_goals.txt

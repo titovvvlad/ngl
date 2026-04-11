@@ -1,0 +1,33 @@
+services:
+  netgrowthlab:
+    build: .
+    container_name: netgrowthlab
+    init: true
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+    network_mode: host
+    volumes:
+      - analytics-data:/app/data
+    environment:
+      - AMO_SUBDOMAIN=${AMO_SUBDOMAIN:-}
+      - AMO_TOKEN=${AMO_TOKEN:-}
+      - AMO_REFRESH_TOKEN=${AMO_REFRESH_TOKEN:-}
+      - AMO_CLIENT_ID=${AMO_CLIENT_ID:-}
+      - AMO_CLIENT_SECRET=${AMO_CLIENT_SECRET:-}
+      - AMO_REDIRECT_URI=${AMO_REDIRECT_URI:-}
+      - AMO_PIPELINE_ID=${AMO_PIPELINE_ID:-}
+      - AMO_STATUS_ID=${AMO_STATUS_ID:-}
+      - ANALYTICS_KEY=${ANALYTICS_KEY:-}
+      - TG_BOT_TOKEN=${TG_BOT_TOKEN:-}
+      - TG_CHAT_IDS=${TG_CHAT_IDS:-}
+      - YM_TOKEN=${YM_TOKEN:-}
+      - YM_COUNTER_ID=${YM_COUNTER_ID:-}
+      - HTTPS_PROXY=http://127.0.0.1:10809
+      - HTTP_PROXY=http://127.0.0.1:10809
+      - PORT=3001
+
+volumes:
+  analytics-data:

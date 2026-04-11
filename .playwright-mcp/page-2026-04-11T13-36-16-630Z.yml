@@ -1,0 +1,887 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "NetGrowthLab" [ref=e5] [cursor=pointer]:
+        - /url: "#"
+        - img "NetGrowthLab" [ref=e6]
+      - navigation [ref=e7]:
+        - link "Как это работает" [ref=e8] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Кейсы" [ref=e9] [cursor=pointer]:
+          - /url: "#cases"
+        - link "Стоимость" [ref=e10] [cursor=pointer]:
+          - /url: "#pricing"
+        - link "FAQ" [ref=e11] [cursor=pointer]:
+          - /url: "#faq"
+      - button "Получить клиентов конкурентов" [ref=e13]
+  - main [ref=e14]:
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - heading "Клиенты ваших конкурентов от 30₽ за контакт" [level=1] [ref=e20]
+          - paragraph [ref=e22]:
+            - text: Снижаем стоимость лида в 5-7 раз. Делаем всё под ключ —
+            - text: от сбора номеров до обзвона AI-роботом
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - generic [ref=e25]:
+                - generic [ref=e26]: "Кейс: Недвижимость"
+                - generic [ref=e27]: CPL ↓ 86%
+              - generic [ref=e28]:
+                - generic [ref=e29]:
+                  - paragraph [ref=e30]: Было
+                  - paragraph [ref=e31]: 3 500₽
+                - img [ref=e32]
+                - generic [ref=e34]:
+                  - paragraph [ref=e35]: Стало
+                  - paragraph [ref=e36]: 500₽
+            - button "Получить расчёт для вашей ниши" [ref=e37]
+            - paragraph [ref=e38]: Перезвоним за 2 минуты · 400+ компаний доверяют
+        - generic [ref=e39]:
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - generic [ref=e47]: Личный кабинет NetGrowthLab
+              - generic [ref=e50]: Онлайн — 23 посетителя
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: "47"
+                - generic [ref=e54]: Лидов сегодня
+              - generic [ref=e56]:
+                - generic [ref=e57]: 12.3%
+                - generic [ref=e58]: Конверсия
+              - generic [ref=e60]:
+                - generic [ref=e61]: "312"
+                - generic [ref=e62]: За неделю
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - generic [ref=e65]: Телефон / Источник
+                - generic [ref=e66]: На сайте
+                - generic [ref=e67]: Статус
+              - generic [ref=e68]:
+                - generic [ref=e69]:
+                  - generic [ref=e70]:
+                    - generic [ref=e71]: +7 (926) ***-**-34
+                    - generic [ref=e72]: competitor-site-1.ru
+                  - generic [ref=e73]: 4 мин 12 с
+                  - generic [ref=e74]: Горячий
+                - generic [ref=e75]:
+                  - generic [ref=e76]:
+                    - generic [ref=e77]: +7 (495) ***-**-87
+                    - generic [ref=e78]: competitor-site-3.ru
+                  - generic [ref=e79]: 7 мин 03 с
+                  - generic [ref=e80]: Тёплый
+                - generic [ref=e81]:
+                  - generic [ref=e82]:
+                    - generic [ref=e83]: +7 (903) ***-**-12
+                    - generic [ref=e84]: competitor-site-2.ru
+                  - generic [ref=e85]: 2 мин 45 с
+                  - generic [ref=e86]: Новый
+                - generic [ref=e87]:
+                  - generic [ref=e88]:
+                    - generic [ref=e89]: +7 (916) ***-**-63
+                    - generic [ref=e90]: competitor-site-1.ru
+                  - generic [ref=e91]: 5 мин 30 с
+                  - generic [ref=e92]: Горячий
+                - generic [ref=e93]:
+                  - generic [ref=e94]:
+                    - generic [ref=e95]: +7 (985) ***-**-91
+                    - generic [ref=e96]: competitor-site-3.ru
+                  - generic [ref=e97]: 1 мин 58 с
+                  - generic [ref=e98]: Тёплый
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - generic [ref=e103]: Новый лид
+              - generic [ref=e104]: только что
+            - paragraph [ref=e105]: +7 (926) ***-**-34
+            - paragraph [ref=e106]: "Источник: competitor-site-1.ru"
+            - paragraph [ref=e107]: "Время на сайте: 4 мин 12 с"
+      - generic [ref=e108]:
+        - generic [ref=e109]: Узнайте как это работает
+        - link "Прокрутить вниз" [ref=e110] [cursor=pointer]:
+          - /url: "#how-it-works"
+          - img [ref=e111]
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - img [ref=e118]
+        - generic "400+" [ref=e121]:
+          - generic [ref=e122]:
+            - generic [ref=e124]: "4"
+            - generic [ref=e126]: "0"
+            - generic [ref=e128]: "0"
+          - text: +
+        - generic [ref=e129]: проектов
+      - generic [ref=e130]:
+        - img [ref=e132]
+        - generic "3" [ref=e135]:
+          - generic [ref=e138]: "3"
+        - generic [ref=e139]: года на рынке
+      - generic [ref=e140]:
+        - img [ref=e142]
+        - generic "48ч" [ref=e145]:
+          - generic [ref=e146]:
+            - generic [ref=e148]: "4"
+            - generic [ref=e150]: "8"
+          - text: ч
+        - generic [ref=e151]: до первых лидов
+      - generic [ref=e152]:
+        - img [ref=e154]
+        - generic [ref=e156]: в 2-5x
+        - generic [ref=e157]: в 2-5x дешевле Директа
+    - generic [ref=e159]:
+      - generic [ref=e160]:
+        - heading "Ваши конкуренты тратят миллионы на рекламу. Вы можете забрать их клиентов" [level=2] [ref=e161]
+        - paragraph [ref=e162]: Пока вы боретесь за клики в Директе — есть способ получать тех же клиентов в 5 раз дешевле
+      - generic [ref=e163]:
+        - generic [ref=e165]:
+          - img [ref=e167]
+          - generic [ref=e169]: 70%
+          - generic [ref=e170]: бюджета уходит впустую
+          - heading "Вы платите за клики, а не за клиентов" [level=3] [ref=e171]
+          - paragraph [ref=e172]: Средний CPL в Директе — 2 000-5 000₽. Из 100 кликов только 2-3 оставят заявку. Остальные 97 — деньги на ветер.
+        - generic [ref=e174]:
+          - img [ref=e176]
+          - generic [ref=e178]: +43%
+          - generic [ref=e179]: рост CPL за год
+          - heading "Конкуренты забирают ваших клиентов" [level=3] [ref=e180]
+          - paragraph [ref=e181]: Пока вы тратите бюджет на рекламу, ваши конкуренты тоже борются за тех же клиентов. Аукцион разогревается — CPL растёт.
+        - generic [ref=e183]:
+          - img [ref=e185]
+          - generic [ref=e187]: 83%
+          - generic [ref=e188]: лидов теряются без быстрого звонка
+          - heading "Лиды остывают, пока вы их обрабатываете" [level=3] [ref=e189]
+          - paragraph [ref=e190]: Между заявкой и звонком проходят часы. За это время клиент уже нашёл другого подрядчика или забыл о вас.
+      - generic [ref=e191]:
+        - paragraph [ref=e192]: Есть способ получать клиентов дешевле и быстрее
+        - link "Узнать как" [ref=e193] [cursor=pointer]:
+          - /url: "#how-it-works"
+          - text: Узнать как
+          - img [ref=e194]
+    - generic [ref=e197]:
+      - heading "Как наши клиенты забирают трафик у конкурентов" [level=2] [ref=e199]
+      - generic [ref=e200]:
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - generic [ref=e205]:
+                - generic [ref=e206]: 🏠
+                - generic [ref=e207]: Кейс
+              - generic [ref=e208]: "-86% CPL"
+            - heading "Недвижимость / Ремонт квартир" [level=3] [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: Было
+              - generic [ref=e213]:
+                - generic [ref=e214]:
+                  - generic [ref=e215]: Бюджет
+                  - generic [ref=e216]: 9.3 млн ₽
+                - generic [ref=e217]:
+                  - generic [ref=e218]: Лиды
+                  - generic [ref=e219]: 2 660
+                - generic [ref=e220]:
+                  - generic [ref=e221]: Стоимость лида
+                  - generic [ref=e222]: 3 500 ₽
+            - generic [ref=e223]:
+              - generic [ref=e224]: Стало
+              - generic [ref=e225]:
+                - generic [ref=e226]:
+                  - generic [ref=e227]: Бюджет
+                  - generic [ref=e228]: 2.1 млн ₽
+                - generic [ref=e229]:
+                  - generic [ref=e230]: Лиды
+                  - generic [ref=e231]: 4 200
+                - generic [ref=e232]:
+                  - generic [ref=e233]: Стоимость лида
+                  - generic [ref=e234]: 500 ₽
+          - generic [ref=e235]:
+            - paragraph [ref=e236]: Компания использовала Яндекс.Директ и SEO. После перехода на NetGrowthLab стоимость лида снизилась с 3 500₽ до 500₽, а количество лидов выросло на 58%.
+            - button "Хочу такие же результаты" [ref=e237]
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - generic [ref=e241]:
+              - generic [ref=e242]:
+                - generic [ref=e243]: 🚗
+                - generic [ref=e244]: Кейс
+              - generic [ref=e245]: "-84% CPL"
+            - heading "Автодилер / Продажа автомобилей" [level=3] [ref=e246]
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - generic [ref=e249]: Было
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - generic [ref=e252]: Бюджет
+                  - generic [ref=e253]: 5.2 млн ₽
+                - generic [ref=e254]:
+                  - generic [ref=e255]: Лиды
+                  - generic [ref=e256]: 1 300
+                - generic [ref=e257]:
+                  - generic [ref=e258]: Стоимость лида
+                  - generic [ref=e259]: 4 000 ₽
+            - generic [ref=e260]:
+              - generic [ref=e261]: Стало
+              - generic [ref=e262]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]: Бюджет
+                  - generic [ref=e265]: 1.8 млн ₽
+                - generic [ref=e266]:
+                  - generic [ref=e267]: Лиды
+                  - generic [ref=e268]: 2 800
+                - generic [ref=e269]:
+                  - generic [ref=e270]: Стоимость лида
+                  - generic [ref=e271]: 643 ₽
+          - generic [ref=e272]:
+            - paragraph [ref=e273]: Автодилер тратил более 5 млн в месяц на контекст. С NetGrowthLab получил x2 лидов при снижении бюджета на 65%.
+            - button "Хочу такие же результаты" [ref=e274]
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - generic [ref=e278]:
+              - generic [ref=e279]:
+                - generic [ref=e280]: 💰
+                - generic [ref=e281]: Кейс
+              - generic [ref=e282]: "-86% CPL"
+            - heading "Финансовые услуги / Кредитование" [level=3] [ref=e283]
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e286]: Было
+              - generic [ref=e287]:
+                - generic [ref=e288]:
+                  - generic [ref=e289]: Бюджет
+                  - generic [ref=e290]: 3.8 млн ₽
+                - generic [ref=e291]:
+                  - generic [ref=e292]: Лиды
+                  - generic [ref=e293]: "950"
+                - generic [ref=e294]:
+                  - generic [ref=e295]: Стоимость лида
+                  - generic [ref=e296]: 4 000 ₽
+            - generic [ref=e297]:
+              - generic [ref=e298]: Стало
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: Бюджет
+                  - generic [ref=e302]: 1.2 млн ₽
+                - generic [ref=e303]:
+                  - generic [ref=e304]: Лиды
+                  - generic [ref=e305]: 2 100
+                - generic [ref=e306]:
+                  - generic [ref=e307]: Стоимость лида
+                  - generic [ref=e308]: 571 ₽
+          - generic [ref=e309]:
+            - paragraph [ref=e310]: Финансовая компания собирала заявки через лендинги. С нашим сервисом количество качественных лидов выросло в 2.2 раза.
+            - button "Хочу такие же результаты" [ref=e311]
+    - generic [ref=e313]:
+      - generic [ref=e314]:
+        - heading "Как это работает" [level=2] [ref=e315]
+        - paragraph [ref=e316]: От подключения до первых лидов — 48 часов. Вы получаете только заинтересованных клиентов
+      - generic [ref=e317]:
+        - generic [ref=e319]:
+          - generic [ref=e320]: "01"
+          - generic [ref=e321]:
+            - heading "Посетитель заходит на сайт конкурента" [level=3] [ref=e322]
+            - paragraph [ref=e323]: Потенциальный клиент ищет услугу и заходит на сайт вашего конкурента
+        - generic [ref=e324]:
+          - generic [ref=e325]: "02"
+          - generic [ref=e326]:
+            - heading "Система определяет номер" [level=3] [ref=e327]
+            - paragraph [ref=e328]: Наша технология фиксирует номер телефона посетителя в реальном времени
+        - generic [ref=e329]:
+          - generic [ref=e330]: "03"
+          - generic [ref=e331]:
+            - heading "Через 5 минут звонит AI-робот" [level=3] [ref=e332]
+            - paragraph [ref=e333]: Робот звонит по вашему скрипту, представляется и выявляет интерес
+            - generic [ref=e334]:
+              - generic [ref=e335]:
+                - button "Воспроизвести" [ref=e336]:
+                  - img [ref=e337]
+                - paragraph [ref=e340]: Послушайте звонок AI-робота
+              - paragraph [ref=e342]: Реальная запись звонка · Скрипт адаптируется под вашу нишу
+        - generic [ref=e343]:
+          - generic [ref=e344]: "04"
+          - generic [ref=e345]:
+            - heading "Лид попадает в вашу CRM" [level=3] [ref=e346]
+            - paragraph [ref=e347]: Заинтересованный контакт передаётся в CRM со статусом «Горячий» и записью звонка
+        - generic [ref=e348]:
+          - generic [ref=e349]: "05"
+          - generic [ref=e350]:
+            - heading "Вы закрываете сделку" [level=3] [ref=e351]
+            - paragraph [ref=e352]: Работаете только с теми, кто подтвердил интерес — никаких холодных звонков
+    - generic [ref=e354]:
+      - generic [ref=e355]:
+        - heading "Узнайте стоимость лида в вашей нише" [level=2] [ref=e357]
+        - paragraph [ref=e358]: Расскажем сколько клиентов конкурентов можете получить и за какой бюджет
+      - generic [ref=e360]:
+        - textbox "+7 (___) ___-__-__" [ref=e362]
+        - button "Перезвоните мне" [ref=e363]
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - generic [ref=e366]: 📊
+          - text: Расчёт за 2 мин
+        - generic [ref=e367]:
+          - generic [ref=e368]: 🔒
+          - text: NDA
+        - generic [ref=e369]:
+          - generic [ref=e370]: 📞
+          - text: Без обязательств
+    - generic [ref=e373]:
+      - generic [ref=e374]:
+        - heading "Не просто номера — мы обзвоним за вас" [level=2] [ref=e375]
+        - paragraph [ref=e376]: Большинство сервисов дают номера — и всё. Дальше вы сами.
+        - paragraph [ref=e377]: У нас робот уже включён в тариф. Не +45₽, а бесплатно.
+        - paragraph [ref=e378]: ИИ-робот звонит от имени вашей компании, обрабатывает возражения и передаёт только тех, кто подтвердил интерес.
+        - generic [ref=e379]:
+          - generic [ref=e380]:
+            - img [ref=e382]
+            - generic [ref=e384]: Звонит в течение 5 минут после получения номера
+          - generic [ref=e385]:
+            - img [ref=e387]
+            - generic [ref=e389]: До 4 попыток дозвона в разное время
+          - generic [ref=e390]:
+            - img [ref=e392]
+            - generic [ref=e394]: Запись каждого разговора
+          - generic [ref=e395]:
+            - img [ref=e397]
+            - generic [ref=e399]: Передаёт заинтересованных в вашу CRM
+        - button "Обсудить запуск обзвона" [ref=e400]
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e407]: Обработка лидов
+          - button "Без робота С роботом" [ref=e408]:
+            - generic [ref=e409]: Без робота
+            - generic [ref=e412]: С роботом
+        - generic [ref=e413]:
+          - generic [ref=e414]:
+            - generic [ref=e415]:
+              - generic [ref=e416]:
+                - generic [ref=e417]: +7 (926) ***-12
+                - generic [ref=e418]: remont-pro.ru
+              - generic [ref=e419]: Заинтересован
+            - paragraph [ref=e420]: 💬 Хочет ремонт 2-комн., бюджет 800к
+          - generic [ref=e421]:
+            - generic [ref=e422]:
+              - generic [ref=e423]:
+                - generic [ref=e424]: +7 (495) ***-87
+                - generic [ref=e425]: avto-dealer.ru
+              - generic [ref=e426]: Перезвонить
+            - paragraph [ref=e427]: 💬 Занят, просил перезвонить в 18:00
+          - generic [ref=e428]:
+            - generic [ref=e429]:
+              - generic [ref=e430]:
+                - generic [ref=e431]: +7 (903) ***-45
+                - generic [ref=e432]: zubnoj-centr.ru
+              - generic [ref=e433]: Заинтересован
+            - paragraph [ref=e434]: 💬 Нужна имплантация, записался на консультацию
+          - generic [ref=e435]:
+            - generic [ref=e436]:
+              - generic [ref=e437]:
+                - generic [ref=e438]: +7 (916) ***-63
+                - generic [ref=e439]: kredit-bank.ru
+              - generic [ref=e440]: Отказ
+            - paragraph [ref=e441]: 💬 Уже оформил в другом банке
+    - generic [ref=e443]:
+      - generic [ref=e444]:
+        - heading "5 источников лидов — настроим все за вас" [level=2] [ref=e445]
+        - paragraph [ref=e446]: Не ограничиваемся одним каналом. Подключаем все доступные источники горячих контактов для вашей ниши
+      - generic [ref=e447]:
+        - generic [ref=e448]:
+          - img [ref=e450]
+          - generic [ref=e452]: до 20%идентификация
+          - heading "Сайты конкурентов" [level=3] [ref=e453]
+          - paragraph [ref=e454]: Определяем до 20% посетителей сайтов ваших конкурентов
+          - generic [ref=e455]: Настроим за вас
+        - generic [ref=e456]:
+          - img [ref=e458]
+          - generic [ref=e460]: до 20%перехват
+          - heading "Звонки конкурентам" [level=3] [ref=e461]
+          - paragraph [ref=e462]: Перехватываем номера тех, кто звонил вашим конкурентам
+          - generic [ref=e463]: Настроим за вас
+        - generic [ref=e464]:
+          - img [ref=e466]
+          - generic [ref=e468]: 50+категорий
+          - heading "Базы по ОКВЭД" [level=3] [ref=e469]
+          - paragraph [ref=e470]: Сегментированные контакты компаний по виду деятельности
+          - generic [ref=e471]: Настроим за вас
+        - generic [ref=e472]:
+          - img [ref=e474]
+          - generic [ref=e477]: до 70%идентификация
+          - heading "Ваш сайт (пиксель)" [level=3] [ref=e478]
+          - paragraph [ref=e479]: Устанавливаем пиксель — определяем до 70% ваших посетителей
+          - generic [ref=e480]: Настроим за вас
+        - generic [ref=e481]:
+          - img [ref=e483]
+          - generic [ref=e485]: новыйисточник
+          - heading "SMS-нейминги" [level=3] [ref=e486]
+          - paragraph [ref=e487]: Находим тех, кто получал SMS от конкурентов по альфа-имени
+          - generic [ref=e488]: Настроим за вас
+      - generic [ref=e489]:
+        - heading "Средняя конверсия по источникам" [level=3] [ref=e490]
+        - generic [ref=e491]:
+          - generic [ref=e492]:
+            - generic [ref=e493]: Пиксель (ваш сайт)
+            - generic [ref=e496]: 22%
+          - generic [ref=e497]:
+            - generic [ref=e498]: Телефония
+            - generic [ref=e501]: 18%
+          - generic [ref=e502]:
+            - generic [ref=e503]: Сайты конкурентов
+            - generic [ref=e506]: 12%
+          - generic [ref=e507]:
+            - generic [ref=e508]: SMS-нейминги
+            - generic [ref=e511]: 10%
+          - generic [ref=e512]:
+            - generic [ref=e513]: ОКВЭД базы
+            - generic [ref=e516]: 8%
+        - paragraph [ref=e517]: Мы автоматически увеличиваем бюджет на лучшие источники
+      - button "Узнать какие источники подойдут" [ref=e519]
+    - generic [ref=e521]:
+      - generic [ref=e522]:
+        - heading "Вот что вы получите завтра утром" [level=2] [ref=e523]
+        - paragraph [ref=e524]: Реальные контакты людей, которые вчера были на сайтах ваших конкурентов. Робот уже обзвонил и проставил статусы
+      - generic [ref=e525]:
+        - generic [ref=e526]:
+          - generic [ref=e527]:
+            - generic [ref=e530]: Лента контактов — обновляется в реальном времени
+            - generic [ref=e531]: +6 ещё
+          - generic [ref=e532]:
+            - generic [ref=e533]:
+              - generic [ref=e534]:
+                - generic [ref=e535]: +7 (926) ***-**-12
+                - generic [ref=e536]: remont-moscow.ru
+              - generic [ref=e537]:
+                - generic [ref=e538]: 4 мин 12 сек
+                - generic [ref=e539]: Горячий
+            - generic [ref=e540]:
+              - generic [ref=e541]:
+                - generic [ref=e542]: +7 (495) ***-**-87
+                - generic [ref=e543]: avto-dealer.ru
+              - generic [ref=e544]:
+                - generic [ref=e545]: 2 мин 05 сек
+                - generic [ref=e546]: Тёплый
+            - generic [ref=e547]:
+              - generic [ref=e548]:
+                - generic [ref=e549]: +7 (903) ***-**-45
+                - generic [ref=e550]: zubnoj-centr.ru
+              - generic [ref=e551]:
+                - generic [ref=e552]: 6 мин 31 сек
+                - generic [ref=e553]: Горячий
+            - generic [ref=e554]:
+              - generic [ref=e555]:
+                - generic [ref=e556]: +7 (916) ***-**-63
+                - generic [ref=e557]: kredit-online.ru
+              - generic [ref=e558]:
+                - generic [ref=e559]: 1 мин 48 сек
+                - generic [ref=e560]: Новый
+            - generic [ref=e561]:
+              - generic [ref=e562]:
+                - generic [ref=e563]: +7 (925) ***-**-91
+                - generic [ref=e564]: remont-moscow.ru
+              - generic [ref=e565]:
+                - generic [ref=e566]: 3 мин 22 сек
+                - generic [ref=e567]: Горячий
+            - generic [ref=e568]:
+              - generic [ref=e569]:
+                - generic [ref=e570]: +7 (964) ***-**-34
+                - generic [ref=e571]: nedvizhimost.ru
+              - generic [ref=e572]:
+                - generic [ref=e573]: 5 мин 09 сек
+                - generic [ref=e574]: Тёплый
+            - generic [ref=e575]:
+              - generic [ref=e576]:
+                - generic [ref=e577]: +7 (977) ***-**-56
+                - generic [ref=e578]: avto-dealer.ru
+              - generic [ref=e579]:
+                - generic [ref=e580]: 2 мин 44 сек
+                - generic [ref=e581]: Горячий
+            - generic [ref=e582]:
+              - generic [ref=e583]:
+                - generic [ref=e584]: +7 (915) ***-**-78
+                - generic [ref=e585]: stomatolog-spb.ru
+              - generic [ref=e586]:
+                - generic [ref=e587]: 7 мин 18 сек
+                - generic [ref=e588]: Горячий
+        - generic [ref=e589]:
+          - generic [ref=e590]:
+            - paragraph [ref=e591]: Сегодня передано
+            - paragraph [ref=e592]: "0"
+            - paragraph [ref=e593]: контактов клиентам
+          - generic [ref=e594]:
+            - paragraph [ref=e595]: Средний дозвон
+            - paragraph [ref=e596]: 73%
+            - paragraph [ref=e597]: робот дозванивается
+          - generic [ref=e598]:
+            - paragraph [ref=e599]: Конверсия в лид
+            - paragraph [ref=e600]: 5–20%
+            - paragraph [ref=e601]: в 3–5 раз выше рекламы
+          - button "Получить такие же контакты" [ref=e602]
+    - generic [ref=e604]:
+      - generic [ref=e605]:
+        - heading "Сколько вы сэкономите — посчитайте за 30 секунд" [level=2] [ref=e606]
+        - paragraph [ref=e607]: Сравните стоимость лидов через Директ и через NetGrowthLab
+      - generic [ref=e608]:
+        - generic [ref=e609]:
+          - generic [ref=e610]: Ваша ниша
+          - generic [ref=e611]:
+            - button "Недвижимость" [ref=e612]
+            - button "Автодилеры" [ref=e613]
+            - button "Медицина" [ref=e614]
+            - button "Образование" [ref=e615]
+            - button "Финансы" [ref=e616]
+            - button "B2B" [ref=e617]
+        - generic [ref=e618]:
+          - generic [ref=e619]:
+            - text: "Месячный бюджет на рекламу:"
+            - generic [ref=e620]: 300 000 ₽
+          - slider [ref=e621] [cursor=pointer]: "300000"
+          - generic [ref=e622]:
+            - generic [ref=e623]: 60 000 ₽
+            - generic [ref=e624]: 2 000 000 ₽
+        - generic [ref=e625]:
+          - generic [ref=e626]:
+            - generic [ref=e627]: Яндекс Директ
+            - generic [ref=e628]: 86 лидов
+            - generic [ref=e629]: по 3 500 ₽ за лид
+          - generic [ref=e630]:
+            - generic [ref=e631]: NetGrowthLab
+            - generic [ref=e632]: 6 000 лидов
+            - generic [ref=e633]: от 50 ₽ за контакт
+        - generic [ref=e634]:
+          - text: "Экономия:"
+          - generic [ref=e635]: 295 700 ₽
+        - button "Получить точный расчёт для вашей ниши" [ref=e636]
+        - paragraph [ref=e637]: Перезвоним и покажем реальные цифры по нише «Недвижимость»
+    - generic [ref=e639]:
+      - 'heading "Сравните: Директ vs покупка баз vs деанон vs NetGrowthLab" [level=2] [ref=e641]'
+      - table [ref=e645]:
+        - rowgroup [ref=e646]:
+          - row "Параметр Яндекс Директ Покупка баз Сервисы деанона NetGrowthLab" [ref=e647]:
+            - columnheader "Параметр" [ref=e648]
+            - columnheader "Яндекс Директ" [ref=e649]
+            - columnheader "Покупка баз" [ref=e650]
+            - columnheader "Сервисы деанона" [ref=e651]
+            - columnheader "NetGrowthLab" [ref=e652]
+        - rowgroup [ref=e653]:
+          - row "Стоимость лида 2 000 - 5 000 ₽ 500 - 1 500 ₽ от 200 ₽ до 50 ₽" [ref=e654]:
+            - cell "Стоимость лида" [ref=e655]
+            - cell "2 000 - 5 000 ₽" [ref=e656]
+            - cell "500 - 1 500 ₽" [ref=e657]
+            - cell "от 200 ₽" [ref=e658]
+            - cell "до 50 ₽" [ref=e659]
+          - row "Качество лидов Среднее Низкое Среднее Высокое — живой интерес" [ref=e660]:
+            - cell "Качество лидов" [ref=e661]
+            - cell "Среднее" [ref=e662]
+            - cell "Низкое" [ref=e663]
+            - cell "Среднее" [ref=e664]
+            - cell "Высокое — живой интерес" [ref=e665]
+          - row "Обзвон Своими силами Своими силами Нет ИИ-робот включён" [ref=e666]:
+            - cell "Обзвон" [ref=e667]
+            - cell "Своими силами" [ref=e668]
+            - cell "Своими силами" [ref=e669]
+            - cell "Нет" [ref=e670]
+            - cell "ИИ-робот включён" [ref=e671]
+          - row "Настройка Сложная Не нужна Самостоятельно Делаем под ключ" [ref=e672]:
+            - cell "Настройка" [ref=e673]
+            - cell "Сложная" [ref=e674]
+            - cell "Не нужна" [ref=e675]
+            - cell "Самостоятельно" [ref=e676]
+            - cell "Делаем под ключ" [ref=e677]
+          - row "Скорость запуска 1-2 недели Сразу 1-3 дня 48 часов" [ref=e678]:
+            - cell "Скорость запуска" [ref=e679]
+            - cell "1-2 недели" [ref=e680]
+            - cell "Сразу" [ref=e681]
+            - cell "1-3 дня" [ref=e682]
+            - cell "48 часов" [ref=e683]
+          - row "Конкуренция Аукцион Нет Высокая Нет — ваши конкуренты" [ref=e684]:
+            - cell "Конкуренция" [ref=e685]
+            - cell "Аукцион" [ref=e686]
+            - cell "Нет" [ref=e687]
+            - cell "Высокая" [ref=e688]
+            - cell "Нет — ваши конкуренты" [ref=e689]
+          - 'row "Прозрачность Ограниченная Нет Частичная Полная: записи, отчёты" [ref=e690]':
+            - cell "Прозрачность" [ref=e691]
+            - cell "Ограниченная" [ref=e692]
+            - cell "Нет" [ref=e693]
+            - cell "Частичная" [ref=e694]
+            - 'cell "Полная: записи, отчёты" [ref=e695]'
+      - generic [ref=e696]:
+        - heading "В отличие от платформ самообслуживания — мы делаем всё за вас" [level=3] [ref=e697]
+        - generic [ref=e698]:
+          - generic [ref=e699]:
+            - generic [ref=e700]: ✓
+            - paragraph [ref=e701]: Настройка источников
+            - paragraph [ref=e702]: Делаем за вас
+          - generic [ref=e703]:
+            - generic [ref=e704]: ✓
+            - paragraph [ref=e705]: Прозвон лидов
+            - paragraph [ref=e706]: AI-робот включён
+          - generic [ref=e707]:
+            - generic [ref=e708]: ✓
+            - paragraph [ref=e709]: Интеграция в CRM
+            - paragraph [ref=e710]: Настроим
+          - generic [ref=e711]:
+            - generic [ref=e712]: ✓
+            - paragraph [ref=e713]: Оптимизация
+            - paragraph [ref=e714]: Автоматически
+          - generic [ref=e715]:
+            - generic [ref=e716]: ✗
+            - paragraph [ref=e717]: Нужен маркетолог
+            - paragraph [ref=e718]: Нет
+      - button "Начать получать лиды" [ref=e720]
+    - generic [ref=e722]:
+      - heading "Простые и прозрачные условия" [level=2] [ref=e724]
+      - generic [ref=e725]:
+        - generic [ref=e728]:
+          - generic [ref=e729]:
+            - paragraph [ref=e730]: Выберите объём
+            - generic [ref=e731]:
+              - button "1 200" [ref=e732]:
+                - generic [ref=e733]: 1 200
+              - button "2 400 -10%" [ref=e734]:
+                - generic [ref=e735]: 2 400
+                - generic [ref=e736]: "-10%"
+              - button "5 000 -20%" [ref=e737]:
+                - generic [ref=e738]: 5 000
+                - generic [ref=e739]: "-20%"
+              - button "10 000 -30%" [ref=e740]:
+                - generic [ref=e741]: 10 000
+                - generic [ref=e742]: "-30%"
+              - button "20 000 -40%" [ref=e743]:
+                - generic [ref=e744]: 20 000
+                - generic [ref=e745]: "-40%"
+          - generic [ref=e746]:
+            - paragraph [ref=e747]: Стоимость контакта
+            - paragraph [ref=e749]: 50 ₽
+            - paragraph [ref=e750]: "В Яндекс Директ: 2 000–5 000 ₽"
+          - generic [ref=e752]:
+            - generic [ref=e753]: Итого
+            - generic [ref=e754]: 60 000 ₽
+          - generic [ref=e755]:
+            - generic [ref=e756]:
+              - generic [ref=e757]: Абонентская плата
+              - generic [ref=e758]: Нет
+            - generic [ref=e759]:
+              - generic [ref=e760]: Срок баланса
+              - generic [ref=e761]: Бессрочно
+            - generic [ref=e762]:
+              - generic [ref=e763]: Обзвон ИИ-роботом
+              - generic [ref=e764]: Включён
+            - generic [ref=e765]:
+              - generic [ref=e766]: Заморозка
+              - generic [ref=e767]: Без штрафов
+            - generic [ref=e768]:
+              - generic [ref=e769]: Лимит в день
+              - generic [ref=e770]: Без ограничений
+          - button "Обсудить запуск" [ref=e771]
+        - generic [ref=e772]:
+          - generic [ref=e774]:
+            - img [ref=e776]
+            - generic [ref=e778]:
+              - heading "Некачественные лиды заменяем" [level=3] [ref=e779]
+              - paragraph [ref=e780]: Если номер не берёт трубку после 4 попыток — не считаем
+          - generic [ref=e782]:
+            - img [ref=e784]
+            - generic [ref=e786]:
+              - heading "Баланс не сгорает" [level=3] [ref=e787]
+              - paragraph [ref=e788]: Пользуйтесь в своём темпе, заморозьте когда нужно
+          - generic [ref=e790]:
+            - img [ref=e792]
+            - generic [ref=e794]:
+              - heading "Договор + NDA + 152-ФЗ" [level=3] [ref=e795]
+              - paragraph [ref=e796]: Полная юридическая защита, сервера в РФ
+    - generic [ref=e798]:
+      - generic [ref=e799]:
+        - heading "Всё легально и безопасно" [level=2] [ref=e800]
+        - paragraph [ref=e801]: Работаем в полном соответствии с законодательством РФ. Ваши данные под надёжной защитой
+      - generic [ref=e802]:
+        - generic [ref=e803]:
+          - img [ref=e805]
+          - heading "152-ФЗ" [level=3] [ref=e807]
+          - paragraph [ref=e808]: Полное соответствие закону о персональных данных. Работаем только с номерами — без ФИО
+        - generic [ref=e809]:
+          - img [ref=e811]
+          - heading "Договор + NDA" [level=3] [ref=e813]
+          - paragraph [ref=e814]: Официальный договор и соглашение о неразглашении. Ваши данные под защитой
+        - generic [ref=e815]:
+          - img [ref=e817]
+          - heading "Серверы в РФ" [level=3] [ref=e819]
+          - paragraph [ref=e820]: Все данные хранятся на серверах в России. Ничего не уходит за границу
+        - generic [ref=e821]:
+          - img [ref=e823]
+          - heading "Сертификация" [level=3] [ref=e825]
+          - paragraph [ref=e826]: Сертифицировано Минцифры. Работа в полном соответствии с законодательством РФ
+    - generic [ref=e828]:
+      - generic [ref=e829]:
+        - generic [ref=e830]:
+          - generic "400+" [ref=e832]:
+            - generic [ref=e833]:
+              - generic [ref=e835]: "4"
+              - generic [ref=e837]: "0"
+              - generic [ref=e839]: "0"
+            - text: +
+          - generic [ref=e840]: проектов
+        - generic [ref=e841]:
+          - generic "3" [ref=e843]:
+            - generic [ref=e846]: "3"
+          - generic [ref=e847]: года на рынке
+        - generic [ref=e848]:
+          - generic [ref=e849]: 2-5x
+          - generic [ref=e850]: в 2-5x дешевле Директа
+        - generic [ref=e851]:
+          - generic "89%" [ref=e853]:
+            - generic [ref=e854]:
+              - generic [ref=e856]: "8"
+              - generic [ref=e858]: "9"
+            - text: "%"
+          - generic [ref=e859]: клиентов довольны
+      - generic [ref=e860]:
+        - generic [ref=e861]:
+          - heading "Нас рекомендуют" [level=3] [ref=e862]
+          - generic [ref=e863]:
+            - generic [ref=e864]: "4.9"
+            - generic [ref=e865]:
+              - generic [ref=e866]:
+                - img [ref=e867]
+                - img [ref=e869]
+                - img [ref=e871]
+                - img [ref=e873]
+                - img [ref=e875]
+              - paragraph [ref=e877]: Средний рейтинг на 3 платформах
+          - generic [ref=e878]:
+            - generic [ref=e879]:
+              - generic [ref=e880]: CRMindex.ru
+              - generic [ref=e881]: 4.9 / 5.0
+            - generic [ref=e882]:
+              - generic [ref=e883]: In-Scale.ru
+              - generic [ref=e884]: 4.9 / 5.0
+            - generic [ref=e885]:
+              - generic [ref=e886]: Otzyvru.com
+              - generic [ref=e887]: 4.9 / 5.0
+        - generic [ref=e888]:
+          - heading "Интеграции" [level=3] [ref=e889]
+          - generic [ref=e890]:
+            - generic [ref=e891]: AmoCRM
+            - generic [ref=e892]: Bitrix24
+            - generic [ref=e893]: Albato
+            - generic [ref=e894]: Make
+            - generic [ref=e895]: REST API
+            - generic [ref=e896]: Webhook
+            - generic [ref=e897]: 1C
+            - generic [ref=e898]: HubSpot
+            - generic [ref=e899]: Telegram Bot
+            - generic [ref=e900]: Google Sheets
+      - heading "Что говорят клиенты" [level=2] [ref=e901]
+      - generic [ref=e902]:
+        - generic [ref=e904]:
+          - paragraph [ref=e905]: “Подключили 3 сайта конкурентов, за первую неделю получили 89 номеров. Из них 12 дошли до сделки. ROI уже в первый месяц.”
+          - generic [ref=e906]:
+            - generic [ref=e907]: АМ
+            - generic [ref=e908]:
+              - generic [ref=e909]: Алексей Михайлов
+              - generic [ref=e910]: Директор автосалона, Москва
+        - generic [ref=e912]:
+          - paragraph [ref=e913]: “Раньше платили 2500 рублей за лид в Директе. Сейчас получаем за 50 рублей. Разница космическая.”
+          - generic [ref=e914]:
+            - generic [ref=e915]: ИК
+            - generic [ref=e916]:
+              - generic [ref=e917]: Ирина Козлова
+              - generic [ref=e918]: Маркетолог стоматологии, СПб
+        - generic [ref=e920]:
+          - paragraph [ref=e921]: “Главное преимущество — обзвон роботом. Не нужно нанимать колл-центр, робот сам выявляет интерес и передаёт горячих.”
+          - generic [ref=e922]:
+            - generic [ref=e923]: ДВ
+            - generic [ref=e924]:
+              - generic [ref=e925]: Дмитрий Волков
+              - generic [ref=e926]: Руководитель отдела продаж, онлайн-школа
+      - button "Присоединиться к 400+ компаниям" [ref=e928]
+    - generic [ref=e930]:
+      - heading "Частые вопросы" [level=2] [ref=e932]
+      - generic [ref=e933]:
+        - generic [ref=e934]:
+          - button "Как быстро начну получать лидов?" [ref=e935]:
+            - generic [ref=e936]: Как быстро начну получать лидов?
+            - img [ref=e937]
+          - generic [ref=e940]: Запуск за 48 часов. Первые номера — через 3-5 дней после согласования списка сайтов конкурентов. Полный поток — через 1-2 недели.
+        - button "Какие данные я получаю?" [ref=e942]:
+          - generic [ref=e943]: Какие данные я получаю?
+          - img [ref=e944]
+        - button "Что если номера некачественные?" [ref=e947]:
+          - generic [ref=e948]: Что если номера некачественные?
+          - img [ref=e949]
+        - button "Чем вы отличаетесь от сервисов, где всё делаешь сам?" [ref=e952]:
+          - generic [ref=e953]: Чем вы отличаетесь от сервисов, где всё делаешь сам?
+          - img [ref=e954]
+        - button "Сколько это стоит?" [ref=e957]:
+          - generic [ref=e958]: Сколько это стоит?
+          - img [ref=e959]
+        - button "Можно ли приостановить?" [ref=e962]:
+          - generic [ref=e963]: Можно ли приостановить?
+          - img [ref=e964]
+      - generic [ref=e966]:
+        - paragraph [ref=e967]: Остались вопросы?
+        - button "Перезвоните мне" [ref=e968]
+    - generic [ref=e970]:
+      - heading "Получите первых лидов за 48 часов" [level=2] [ref=e971]
+      - generic [ref=e972]: Скидка до 20% при подключении в
+      - generic [ref=e973]:
+        - generic [ref=e974]:
+          - generic [ref=e975]:
+            - generic [ref=e976]:
+              - generic [ref=e977]: "--"
+              - generic [ref=e978]: дней
+            - generic [ref=e979]: ":"
+          - generic [ref=e980]:
+            - generic [ref=e981]:
+              - generic [ref=e982]: "--"
+              - generic [ref=e983]: часов
+            - generic [ref=e984]: ":"
+          - generic [ref=e985]:
+            - generic [ref=e986]:
+              - generic [ref=e987]: "--"
+              - generic [ref=e988]: минут
+            - generic [ref=e989]: ":"
+          - generic [ref=e991]:
+            - generic [ref=e992]: "--"
+            - generic [ref=e993]: секунд
+        - paragraph [ref=e994]: До конца скидок
+      - generic [ref=e996]:
+        - generic [ref=e998]: Шаг 1 из 4
+        - heading "Сколько сайтов конкурентов хотите отслеживать?" [level=3] [ref=e1004]
+        - generic [ref=e1005]:
+          - button "1-3 сайта" [ref=e1006]
+          - button "3-5 сайтов" [ref=e1007]
+          - button "5-10 сайтов" [ref=e1008]
+          - button "Более 10" [ref=e1009]
+      - 'link "Telegram: @netgrowthlab" [ref=e1011] [cursor=pointer]':
+        - /url: https://t.me/netgrowthlab
+  - contentinfo [ref=e1012]:
+    - generic [ref=e1014]:
+      - generic [ref=e1015]:
+        - generic [ref=e1016]:
+          - img "NetGrowthLab" [ref=e1017]
+          - paragraph [ref=e1018]: Лиды с сайтов конкурентов от 30 рублей. ИИ-обзвон и передача горячих клиентов под ключ.
+        - generic [ref=e1019]:
+          - heading "Продукт" [level=4] [ref=e1020]
+          - list [ref=e1021]:
+            - listitem [ref=e1022]:
+              - link "Как это работает" [ref=e1023] [cursor=pointer]:
+                - /url: "#how-it-works"
+            - listitem [ref=e1024]:
+              - link "Кейсы" [ref=e1025] [cursor=pointer]:
+                - /url: "#cases"
+            - listitem [ref=e1026]:
+              - link "Стоимость" [ref=e1027] [cursor=pointer]:
+                - /url: "#pricing"
+        - generic [ref=e1028]:
+          - heading "Информация" [level=4] [ref=e1029]
+          - list [ref=e1030]:
+            - listitem [ref=e1031]:
+              - link "FAQ" [ref=e1032] [cursor=pointer]:
+                - /url: "#faq"
+        - generic [ref=e1033]:
+          - heading "Контакты" [level=4] [ref=e1034]
+          - list [ref=e1035]:
+            - listitem [ref=e1036]: info@netgrowthlab.ru
+            - listitem [ref=e1037]: "Telegram: @netgrowthlab"
+      - generic [ref=e1038]:
+        - paragraph [ref=e1039]: © 2020-2026 NetGrowthLab. Все права защищены.
+        - generic [ref=e1040]:
+          - link "Политика конфиденциальности" [ref=e1041] [cursor=pointer]:
+            - /url: /privacy
+          - link "Публичная оферта" [ref=e1042] [cursor=pointer]:
+            - /url: /offer
